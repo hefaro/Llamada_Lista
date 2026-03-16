@@ -1,0 +1,17 @@
+{
+  "name": "Guardián de Aula - NC",
+  "short_name": "Guardián",
+  "description": "Control de permisos - Institución Narciso Cabal Salcedo",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1067/1067562.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
