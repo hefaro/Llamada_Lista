@@ -1,4 +1,4 @@
-const CACHE_NAME = 'guardian-v2'; // Sube la versión cada vez que hagas cambios grandes
+const CACHE_NAME = 'guardian-v3'; // Sube la versión cada vez que hagas cambios grandes
 const assets = [
   './',
   './index.html',
